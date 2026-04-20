@@ -604,15 +604,13 @@ tbody tr:hover {
   opacity: 0.8;
 }
 
-/* Vibrant Mesh Gradient Veil */
+/* Crisp Dark Veil to prevent "mờ trắng" */
 .brand-hero__veil,
 .page-hero__veil,
 .ops-banner::before {
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 20% 50%, rgba(56, 178, 172, 0.15) 0%, transparent 60%),
-              radial-gradient(circle at 80% 80%, rgba(66, 153, 225, 0.15) 0%, transparent 50%),
-              linear-gradient(180deg, transparent 0%, var(--bg-card) 100%);
+  background: linear-gradient(180deg, rgba(15, 30, 45, 0.3) 0%, rgba(15, 30, 45, 0.7) 100%);
   z-index: 1;
 }
 
@@ -621,8 +619,20 @@ tbody tr:hover {
   background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
 }
 
+.ops-banner--fields {
+  background:
+    linear-gradient(135deg, rgba(14, 61, 71, 0.72) 0%, rgba(24, 95, 95, 0.54) 46%, rgba(21, 32, 43, 0.42) 100%),
+    url("/branding/fields-banner-ai.png") center/cover no-repeat;
+}
+
+.ops-banner--admin {
+  background:
+    linear-gradient(135deg, rgba(8, 35, 45, 0.76) 0%, rgba(20, 78, 90, 0.58) 46%, rgba(8, 35, 45, 0.4) 100%),
+    url("/branding/admin-banner-ai.png") center/cover no-repeat;
+}
+
 .ops-banner::before {
-  background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, transparent 100%);
+  background: linear-gradient(135deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.6) 100%);
 }
 
 .brand-hero__content,
@@ -641,9 +651,8 @@ tbody tr:hover {
 }
 
 .home-hero .brand-hero__veil {
-  background:
-    linear-gradient(90deg, rgba(8, 32, 47, 0.78) 0%, rgba(8, 32, 47, 0.52) 34%, rgba(8, 32, 47, 0.18) 58%, rgba(255, 255, 255, 0.08) 100%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.04) 0%, rgba(247, 250, 252, 0.24) 100%);
+  background: linear-gradient(90deg, rgba(15, 30, 45, 0.9) 0%, rgba(15, 30, 45, 0.6) 40%, transparent 100%),
+              linear-gradient(180deg, transparent 0%, rgba(15, 30, 45, 0.8) 100%);
 }
 
 .home-hero .brand-hero__content {
@@ -661,26 +670,22 @@ tbody tr:hover {
   color: #fff;
 }
 
-/* Glassmorphism Panel */
+/* Standard Glass Panel */
 .glass-panel {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(15, 30, 45, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: var(--radius-xl);
   padding: 48px;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
 }
 
 .home-hero__panel {
   width: min(680px, 100%);
-  padding: 40px 42px;
-  border-radius: 28px;
-  background: linear-gradient(180deg, rgba(249, 252, 255, 0.78) 0%, rgba(241, 247, 251, 0.68) 100%);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(255, 255, 255, 0.38);
-  box-shadow: 0 28px 60px rgba(9, 31, 45, 0.18);
+  padding: 40px 0;
+  /* Removed white backdrop panel to make layout crisp and blend with background */
+  background: transparent;
 }
 
 .brand-hero__content h1,
@@ -690,11 +695,17 @@ tbody tr:hover {
   font-size: clamp(2.5rem, 5vw, 3.5rem);
   font-weight: 800;
   line-height: 1.1;
-  color: var(--text-primary);
+  color: #fff;
   letter-spacing: -0.03em;
-  background: linear-gradient(135deg, var(--accent-dark) 0%, #2b6cb0 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+}
+
+.brand-hero__content p,
+.page-hero__content p {
+  margin: 0;
+  max-width: 600px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.15rem;
+  line-height: 1.6;
 }
 
 .ops-banner__inner h1,
@@ -711,24 +722,23 @@ tbody tr:hover {
 .page-hero__content p {
   margin: 0;
   max-width: 600px;
-  color: var(--text-secondary);
-  font-size: 1.15rem;
-  line-height: 1.6;
+  background: #fff;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .home-hero__title {
-  color: #11394f !important;
-  background: none !important;
-  -webkit-text-fill-color: #11394f !important;
-  font-size: clamp(2.8rem, 5.4vw, 4.3rem) !important;
-  line-height: 1.02 !important;
-  max-width: 11ch;
+  color: #fff !important;
+  font-size: clamp(2rem, 4vw, 3.2rem) !important;
+  line-height: 1.2 !important;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+  margin-bottom: 16px !important;
 }
 
 .home-hero__copy {
-  max-width: 33ch !important;
-  color: #4a6172 !important;
-  font-size: 1.2rem !important;
+  max-width: 48ch !important;
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-size: 1.15rem !important;
 }
 
 .ops-banner__inner p {
@@ -765,14 +775,15 @@ tbody tr:hover {
 }
 
 .home-hero__secondary {
-  background: rgba(255, 255, 255, 0.72);
-  border-color: rgba(255, 255, 255, 0.78);
-  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #fff;
 }
 
 .home-hero__secondary:hover {
-  background: rgba(255, 255, 255, 0.88);
-  border-color: rgba(255, 255, 255, 0.96);
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+  color: #fff;
 }
 
 .home-hero__meta {
@@ -787,20 +798,21 @@ tbody tr:hover {
   flex-direction: column;
   gap: 6px;
   padding: 14px 16px;
-  border-radius: 18px;
-  background: rgba(255, 255, 255, 0.44);
-  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 12px;
+  background: rgba(15, 30, 45, 0.4);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .home-hero__meta strong {
   font-size: 0.95rem;
-  color: #14384d;
+  color: #fff;
 }
 
 .home-hero__meta span {
   font-size: 0.88rem;
   line-height: 1.5;
-  color: #5e7180;
+  color: rgba(255, 255, 255, 0.75);
 }
 
 /* BENTO GRID */
@@ -890,6 +902,18 @@ tbody tr:hover {
   gap: 20px;
   background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
   color: #fff;
+}
+
+.auth-stage__visual--login {
+  background:
+    linear-gradient(180deg, rgba(10, 58, 72, 0.62) 0%, rgba(11, 40, 54, 0.7) 100%),
+    url("/branding/login-visual-ai.png") center/cover no-repeat;
+}
+
+.auth-stage__visual--register {
+  background:
+    linear-gradient(180deg, rgba(15, 82, 76, 0.58) 0%, rgba(17, 47, 55, 0.66) 100%),
+    url("/branding/register-visual-ai.png") center/cover no-repeat;
 }
 
 .auth-stage__visual::before {
@@ -1945,7 +1969,7 @@ tbody tr:hover {
 
   .home-hero__title {
     max-width: 100%;
-    font-size: clamp(2.2rem, 11vw, 3.2rem) !important;
+    font-size: clamp(1.8rem, 8vw, 2.5rem) !important;
   }
 
   .home-hero__copy {

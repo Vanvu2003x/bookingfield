@@ -48,7 +48,7 @@ export default function LoginPage() {
   return (
     <SiteShell mode="app" hideStatusBar>
       <section className="auth-stage animate-rise">
-        <div className="auth-stage__visual">
+        <div className="auth-stage__visual auth-stage__visual--login">
           <p className="auth-stage__eyebrow">⚽ Sân bóng đá phủi</p>
           <h1 className="auth-stage__title">Chào mừng bạn quay trở lại!</h1>
           <p className="auth-stage__copy">
