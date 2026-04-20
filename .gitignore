@@ -1,0 +1,10 @@
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+frontend/.next/
+backend/dist/
+backend/drizzle/meta/
+*.log
+.env
+.env.*
+!.env.example
