@@ -1,0 +1,24 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoBg" x1="32" y1="24" x2="224" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38B2AC"/>
+      <stop offset="1" stop-color="#1F4F5F"/>
+    </linearGradient>
+    <linearGradient id="logoLine" x1="72" y1="68" x2="184" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6FFFA"/>
+      <stop offset="1" stop-color="#81E6D9"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="216" height="216" rx="56" fill="url(#logoBg)"/>
+  <rect x="62" y="64" width="132" height="128" rx="30" stroke="url(#logoLine)" stroke-width="10"/>
+  <path d="M128 64V192" stroke="#E6FFFA" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="28" stroke="#E6FFFA" stroke-width="8"/>
+  <path d="M166 86C182 92 195 105 202 122" stroke="#F4FFFD" stroke-width="8" stroke-linecap="round"/>
+  <path d="M199 109L203 125L188 130" stroke="#F4FFFD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="176" cy="82" r="14" fill="#F7FAFC"/>
+  <path d="M176 72L182.5 76.5L181.5 84.5L176 89L170.5 84.5L169.5 76.5L176 72Z" fill="#1F4F5F"/>
+  <path d="M176 72V89" stroke="#1F4F5F" stroke-width="2.5"/>
+  <path d="M170 77.5H182" stroke="#1F4F5F" stroke-width="2.5"/>
+  <path d="M171 84L181 78" stroke="#1F4F5F" stroke-width="2.5"/>
+  <path d="M181 84L171 78" stroke="#1F4F5F" stroke-width="2.5"/>
+</svg>
